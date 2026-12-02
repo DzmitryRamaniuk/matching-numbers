@@ -1,5 +1,6 @@
 # Matching Numbers
 
+**(Demo)[https://dzmitryramaniuk.github.io/matching-numbers/]**
 A personal clone of the Matching Numbers puzzle. It is a plain web app that you
 install on an Android phone as a home-screen app. The service worker caches the app files, so it works offline after the first visit.
 
